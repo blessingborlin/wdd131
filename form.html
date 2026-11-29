@@ -31,6 +31,83 @@
                     <option value="product4">Product 5</option>
                 </select>
             </fieldset>
+             <fieldset>
+                <legend>Overall Rating</legend>
+
+                <div class="ratings">
+                    <label>
+                        <span>☆</span>
+                        <input type="radio" name="rating" value="1" required>
+                    </label>
+
+                    <label>
+                        <span>☆☆</span>
+                        <input type="radio" name="rating" value="2">
+                    </label>
+
+                    <label>
+                        <span>☆☆☆</span>
+                        <input type="radio" name="rating" value="3">
+                    </label>
+
+                    <label>
+                        <span>☆☆☆☆</span>
+                        <input type="radio" name="rating" value="4">
+                    </label>
+
+                    <label>
+                        <span>☆☆☆☆☆</span>
+                        <input type="radio" name="rating" value="5">
+                    </label>
+                </div>
+            </fieldset>
+
+            <fieldset>
+                <label for="installDate">Date of Installation</label>
+                <input type="date" id="installDate"
+                       name="installDate" required>
+            </fieldset>
+
+            <fieldset>
+                <legend>
+                    Which features in this page was useful in the product?
+                    <em>(Check all that apply)</em>
+                </legend>
+
+                <div class="checkbox-options">
+                    <label>
+                        <input type="checkbox" name="features"
+                               value="Durability">
+                        Durability
+                    </label>
+
+                    <label>
+                        <input type="checkbox" name="features"
+                               value="Ease of Use">
+                        Ease of Use
+                    </label>
+
+                    <label>
+                        <input type="checkbox" name="features"
+                               value="Performance">
+                        Performance
+                    </label>
+
+                    <label>
+                        <input type="checkbox" name="features"
+                               value="Design">
+                        Design
+                    </label>
+                </div>
+            </fieldset>
+
+            <fieldset>
+                <label for="writtenReview">
+                    Written Review <span class="optional">(Optional)</span>
+                </label>
+                <textarea id="writtenReview" name="writtenReview"
+                          rows="5"></textarea>
+            </fieldset>
 
 
 
