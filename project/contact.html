@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+   <header>
+    <img src="images/logo.png" alt="Blexxy Delicious Food Logo" width="200">
+    <div>
+        <h1> Blexxy Delicious Food</h1>
+    </div>
+    <nav>
+       <button id="menu-button">☰</button>
+        <ul id="navigation">
+          <li><a href="index.html"> Home </a></li>
+          <li><a href="contact.html"> Contact Us</a></li>
+          <li><a href="about-us.html"> About Us</a></li>
+        </ul>
+    </nav>
+   </header> 
+   <main>
+            <table>
+            <tr>
+                <td>
+                    <img src="images/location.jpg" alt="location map">
+                </td>
+
+                <td>
+                    <form>
+                        <label for="name">Name</label>
+                        <input type="text" id="name" name="name" placeholder="Placeholder">
+                        <br><br>
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" placeholder="Placeholder">
+                        <br><br>
+                        <label for="purpose">Message Purposes</label>
+                        <textarea id="purpose" name="purpose"></textarea>
+                        <br><br>
+                        <p>Would you like to order from us?</p>
+                        <input type="radio" id="yes" name="updates" value="yes">
+                        <label for="yes">Yes</label>
+                        <input type="radio" id="no" name="updates" value="no">
+                        <label for="no">No</label>
+                        <br><br>
+                        <input type="checkbox" id="agree" name="agree" value="yes">
+                        <label for="agree">I agree to the terms and conditions.</label>
+                        <br><br>
+                        <button type="submit"> Submit</button>
+                    </form>
+                </td>
+            </tr>
+        </table>
+
+
+   </main>
+   <footer>
+        <p> ©<span id="currentyear"></span> Blexxy Delicious Food</p>  
+        <p id="lastModified"></p>
+   </footer>
+</body>
+</html>
