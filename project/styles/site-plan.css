@@ -14,14 +14,16 @@ header div{
     margin-top: -60px;
 }
 @media (min-width: 740px) {
-    header{ padding: 0;
-    background-color: #800080;
+    header{
+        padding: 0;
+        background-color: #800080;
+        
     }
 }
 h1{
     font-size: 90px;
     margin-top: 0;
-    color: #000000;
+    color: #fff;
 }
 .theme{
     width: 11%;
@@ -31,9 +33,6 @@ h1{
 .theme div{
     padding: 40px;
 } 
-p{
-    color: #000;
-}
 .colo{
     background-color: brown ;
     width: 14%;
@@ -53,19 +52,40 @@ figure img {
     width: 125px;
     height: 120px;
     object-fit: cover;
-
+}
+nav a:hover {
+	text-decoration: overline;
+}
+header nav ul a{
+    color: white;
+    text-decoration: none;
+}
+header nav ul{
+    background-color: black;
+    list-style-type: none;
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+}
+a {
+  display: block;
+  margin: 0;
+  margin-top:  20px;
+  padding: 2px 20px;
+  line-height: 1.2;
+  margin-right: 199px;
 }
 h2{
     color:red ;
 }
 .domain{
-    background-color: #add8e6;
+    background-color: #add8e6 ;
     width: 25%;
 }
 footer{
     background-color: #800080;
     padding: 1px;
-    color: #ffffff;
+    color: #fff;
     text-align: center; 
 }
 
