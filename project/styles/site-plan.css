@@ -44,6 +44,17 @@ p{
     padding: 10px;
     margin-top: -6px;
 }
+figure {
+    display: inline-block;
+    margin: 20px;
+}
+
+figure img {
+    width: 125px;
+    height: 120px;
+    object-fit: cover;
+
+}
 h2{
     color:red ;
 }
