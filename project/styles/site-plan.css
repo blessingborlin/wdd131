@@ -23,7 +23,7 @@ header div{
 h1{
     font-size: 90px;
     margin-top: 0;
-    color: #fff;
+    color: white;
 }
 .theme{
     width: 11%;
@@ -61,11 +61,27 @@ header nav ul a{
     text-decoration: none;
 }
 header nav ul{
-    background-color: black;
     list-style-type: none;
     display: flex;
     justify-content: space-between;
     padding: 10px;
+}
+@media screen and (max-width: 600px) {
+    #menu-button {
+        display: block;
+    }
+    #navigation {
+        display: none
+    }
+    #navigation.open {
+        display: flex;
+        flex-direction: column;
+    }
+}
+nav a:hover {
+	text-decoration: underline double;
+	background-color: white;
+	color: #000;
 }
 a {
   display: block;
