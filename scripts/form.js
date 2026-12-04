@@ -3,6 +3,24 @@ document.getElementById("lastModified").textContent = "Last Modified: " + docume
 const year = new Date().getFullYear();
 document.getElementById("currentyear").textContent = year;
 
+const productSelect = document.querySelector("#productName");
+
+products.forEach((product) => {
+    const option = document.createElement("option");
+    option.value = product.id;
+    option.textContent = product.name;
+    productSelect.appendChild(option);
+});
+
+let reviewCount = Number(localStorage.getItem("reviewCount")) || 0;
+
+document.querySelector("#reviewCount").textContent = reviewCount;
+reviewCount++;
+
+localStorage.setItem("reviewCount", reviewCount);
+
+document.querySelector("#reviewCount").textContent = reviewCount;
+
 const products = [
   {
     id: "fc-1888",
