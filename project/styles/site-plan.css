@@ -154,6 +154,10 @@ footer{
     overflow: hidden;
     background: white;
 }
+img {
+  width: 200px;
+  height: auto;
+}
 .container {
     width: 100%;
     max-width: 100%;

@@ -6,3 +6,7 @@
 .text{
     text-align: left;
 }
+img {
+  width: 200px;
+  height: auto;
+}
