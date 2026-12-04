@@ -103,9 +103,10 @@ h2{
 }
 footer{
     background-color: #800080;
-    padding: 1px;
+    padding: 20px;
     color: #fff;
     text-align: center; 
+    width: 100%;
 }
 
 
