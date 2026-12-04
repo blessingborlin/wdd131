@@ -50,6 +50,7 @@ h1{
     margin-top: 0;
     color: white;
 }
+
 .theme{
     width: 14%;
     margin: 0;
@@ -78,6 +79,15 @@ header nav ul{
     justify-content: space-between;
     padding: 10px;
 }
+#menu {
+    display: none;
+}
+
+nav {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+}
 @media screen and (max-width: 600px) {
     #menu-button {
         display: block;
@@ -88,6 +98,19 @@ header nav ul{
     #navigation.open {
         display: flex;
         flex-direction: column;
+    }
+    #menu {
+        display: block;
+    }
+
+    nav {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+    }
+
+    nav.show {
+        display: flex;
     }
 }
 nav a:hover {
