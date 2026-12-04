@@ -14,3 +14,12 @@ menuButton.addEventListener("click", () => {
         menuButton.textContent = "☰";
     }
 });
+const products = [
+    { name: "French fries", price: 500 },
+    { name: "Vegetable soup", price: 300 },
+    { name: "Mixed vegetable salad", price: 200 }
+];
+
+products.forEach(function(product) {
+    console.log(`${product.name} costs $${product.price}`);
+});
