@@ -7,6 +7,15 @@
     padding: 3px;
     box-sizing: border-box;  
 }
+body {
+    margin: 0;
+    overflow-x: hidden;
+}
+header nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
 header div{
     color: #ffffff;
     padding: 0;
@@ -17,8 +26,11 @@ header div{
     header{
         padding: 0;
         background-color: #800080;
-        
+        width: 100%;
+        max-width: 100%;
+        box-sizing: border-box;
     }
+    
 }
 
 h1{
@@ -109,7 +121,10 @@ footer{
     overflow: hidden;
     background: white;
 }
-
+.container {
+    width: 100%;
+    max-width: 100%;
+}
 .color{
     height: 50px;
 }
