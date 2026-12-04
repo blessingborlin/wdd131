@@ -27,40 +27,13 @@ h1{
     color: white;
 }
 .theme{
-    width: 10%;
-    padding: 40px;
+    width: 14%;
     margin: 0;
-    background-color:purple ;
-    
+    background-color: #a52a2a;   
 } 
-.me{
-    width: 10%;
-    padding: 40px;
-    background-color: #fff ;
-    
-}
-.you{
-    width: 10%;
-    padding: 40px;
-    background-color: brown ;
-    
-}
-
 .theme div{
     padding: 40px;
 } 
-.colo{
-    background-color: brown ;
-    width: 14%;
-}
-.color-card{
-    background-color: #add8e6;
-    width: 10%;
-    padding: 10px;
-    margin-top: -6px;
-}
-    
-
 figure {
     display: inline-block;
     margin: 20px;
@@ -123,3 +96,48 @@ footer{
     text-align: center; 
 }
 
+
+.colors {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+}
+
+.color-boxes {
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    overflow: hidden;
+    background: white;
+}
+
+.color{
+    height: 50px;
+}
+
+.purple {
+    background-color: #800080 ;
+}
+
+.cream {
+    background-color: #FAF6EC;
+}
+
+.brown {
+    background-color: #a52a2a;
+}
+
+.black {
+    background-color: #000;
+}
+
+.color-boxes p,
+.color-boxes small {
+    margin: 5px;
+    display: block;
+}
+
+@media (max-width: 600px) {
+    .colors {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
