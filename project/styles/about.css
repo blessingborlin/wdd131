@@ -5,8 +5,23 @@
 }
 .text{
     text-align: left;
+    color: blue;
 }
 img {
   width: 200px;
   height: auto;
+}
+.photo {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.photo img{
+  width: 200px;
+  height: auto;
+}
+
+.text {
+  flex: 1;
 }
