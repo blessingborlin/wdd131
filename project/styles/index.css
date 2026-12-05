@@ -1,13 +1,27 @@
 .class{
     text-align: center;
     padding: 20px;
-
+    font-size: 60px;
+}
+.mine{
+    text-align: center;
+    padding: 20px;
+    font-size: 30px;
 }
 img {
   width: 200px;
   height: auto;
 }
+.food{
+  width: 500px;
+}
 .text{
-    text-align: left;
-    color: blue;
+  text-align: left;
+  color: blue;
+  flex: 1;
+}
+.photo {
+  display: flex;
+  align-items: center;
+  gap: 80px;
 }
