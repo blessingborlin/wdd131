@@ -42,3 +42,10 @@ form button {
 .location{
   width: 850px;
 }
+#orderBox {
+  margin-top: 10px;
+}
+#food{
+  width: 100%;
+  padding: 12px;
+}

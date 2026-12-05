@@ -9,6 +9,7 @@
     <link rel="stylesheet" href="styles/site-plan.css">
     <link rel="stylesheet" href="styles/contact.css">
     <script src="scripts/site-plan.js" defer></script>
+    <script src="scripts/contact.js" defer></script>
 </head>
 <body>
    <header>
@@ -56,18 +57,40 @@
                             <input type="tel" name="phone" placeholder="Enter phone number" required>
                         </div>
 
-                      <p>Would you like to order from us?</p>
-                      <input type="radio" id="yes" name="updates" value="yes">
-                      <label for="yes">Yes</label>
-                      <input type="radio" id="no" name="updates" value="no">
-                      <label for="no">No</label>
-                      <input type="radio" id="maybe" name="updates" value="maybe">
-                      <label for="maybe">Not Really</label>
-                        
+
+                       <label> Please Would you like to order from us today?</label>
+                       <input type="radio" name="order" value="yes"> Yes
+                       <input type="radio" name="order" value="no"> No
+
+                        <div id="orderBox" hidden>
+                            <label for="food"> Plase What would you like to order from us today?</label>
+                            <select id="food">
+                                <option value="">Select a meal</option>
+                                <option>Chicken and vegetable salad</option>
+                                <option> Vegetable soup </option>
+                                <option>  Grilled steak  </option>
+                                <option>Spicy chicken stew</option>
+                                <option>  Pancakes    </option>                                 
+                                <option>   Mini doughnuts</option>
+                                <option>   egg, avocado and vegetables</option>
+                                <option>   Grilled chicken salad</option>
+                                <option>   Pasta with mixed vegetables</option>
+                                <option>   Mixed vegetable salad</option>
+                                <option>   stew rice and vegetables</option>
+                                <option>   ganished jellof rice</option>
+                                <option>   French fries</option>
+                                <option>   Rice, grilled meat, boiled egg and vegetables</option>
+                               
+
+                            </select>
+                            <p id="successMessage" hidden>
+                                 Thanks for your order! Your order is ready for delivery.
+                            </p>
+                        </div> 
                       <input type="checkbox" id="agree" name="agree" value="yes">
                       <label for="agree">I agree to the terms and conditions.</label>
                     
-                      <button class="button" type="submit">Submit</button>
+                      <button class="button" type="submit">Submit Your Order</button>
                    </form>
                 </td>  
             </tr>
