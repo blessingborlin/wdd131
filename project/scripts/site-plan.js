@@ -23,3 +23,16 @@ const products = [
 products.forEach(function(product) {
     console.log(`${product.name} costs $${product.price}`);
 });
+const food = {
+  name: "French fries",
+  price: 4000
+
+
+};
+
+document.querySelector("#foodName").textContent = food.name;
+if (price > 5000) {
+  console.log("Expensive meal");
+} else {
+  console.log("Affordable meal");
+}
