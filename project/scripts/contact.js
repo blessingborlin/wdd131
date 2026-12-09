@@ -12,4 +12,5 @@ const successMessage = document.querySelector("#successMessage");
 form.addEventListener("submit", (event) => {
   event.preventDefault();
   successMessage.hidden = false;
+  form.reset();
 });

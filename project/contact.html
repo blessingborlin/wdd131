@@ -59,8 +59,19 @@
 
 
                        <label> Please Would you like to order from us today?</label>
-                       <input type="radio" name="order" value="yes"> Yes
-                       <input type="radio" name="order" value="no"> No
+                       
+                        <div class="order-options">
+                            <label>
+                               <input type="radio" name="order" value="yes">
+                                Yes
+                            </label>
+
+                           <label>
+                              <input type="radio" name="order" value="no">
+                               No
+                            </label>
+                        </div>
+                    
 
                         <div id="orderBox" hidden>
                             <label for="food"> Plase What would you like to order from us today?</label>
@@ -80,17 +91,18 @@
                                 <option>   ganished jellof rice</option>
                                 <option>   French fries</option>
                                 <option>   Rice, grilled meat, boiled egg and vegetables</option>
-                               
-
+                            
                             </select>
                             <p id="successMessage" hidden>
-                                 Thanks for your order! Your order is ready for delivery.
+                                Thanks for your order! Your order is ready for delivery.
                             </p>
                         </div> 
-                      <input type="checkbox" id="agree" name="agree" value="yes">
-                      <label for="agree">I agree to the terms and conditions.</label>
+                        <label>
+                            <input type="checkbox" id="terms" name="terms" required>
+                            I agree to the  Terms and Services</a>
+                       </label>
                     
-                      <button class="button" type="submit">Submit Your Order</button>
+                        <button type="submit" class="submit">Submit</button>
                    </form>
                 </td>  
             </tr>
