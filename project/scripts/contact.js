@@ -15,3 +15,14 @@ form.addEventListener("submit", (event) => {
   form.reset();
   successMessage.textContent = `Thanks for the order. Your order is ready to deliver.`;
 });
+form.addEventListener("submit", (event) => {
+    event.preventDefault();
+
+    let orderCount = Number(localStorage.getItem("orderCount")) || 0;
+
+    orderCount++;
+
+    localStorage.setItem("orderCount", orderCount);
+
+    message.textContent = `Thanks for the order. Your order is ready to deliver.`;
+});
