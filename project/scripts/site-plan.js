@@ -23,16 +23,46 @@ const products = [
 products.forEach(function(product) {
     console.log(`${product.name} costs $${product.price}`);
 });
-const food = {
-  name: "French fries",
-  price: 4000
-
-
-};
-
 document.querySelector("#foodName").textContent = food.name;
 if (price > 5000) {
   console.log("Expensive meal");
 } else {
   console.log("Affordable meal");
 }
+const form = document.querySelector("#orderForm");
+const foodSelect = document.querySelector("#food");
+const message = document.querySelector("#message");
+const options = document.querySelector("#options");
+
+const meals = [
+  { name: "Vegetable Soup", price: 3000 },
+  { name: "French fries", price: 3500 },
+  { name: "Grilled steak", price: 2500 },
+  { name: "Mini doughnuts", price: 1500 }
+];
+
+meals.forEach((meal) => {
+  const option = document.createElement("option");
+  option.value = meal.name;
+  option.textContent = `${meal.name} - ₦${meal.price}`;
+  foodSelect.appendChild(option);
+});
+
+function showFoodOptions() {
+  options.style.display = "block";
+}
+
+function confirmOrder(event) {
+  event.preventDefault();
+
+  message.textContent = `Thanks for the order. Your order is ready to deliver.`;
+
+  let orders = JSON.parse(localStorage.getItem("orders")) || [];
+  orders.push(foodSelect.value);
+
+  localStorage.setItem("orders", JSON.stringify(orders));
+}
+
+document.querySelector("#yes").addEventListener("change", showFoodOptions);
+
+form.addEventListener("submit", confirmOrder);
