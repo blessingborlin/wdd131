@@ -41,10 +41,10 @@ const meals = [
   { name: "Mini doughnuts", price: 1500 }
 ];
 
-meals.forEach((meal) => {
+meals.forEach((food) => {
   const option = document.createElement("option");
-  option.value = meal.name;
-  option.textContent = `${meal.name} - ₦${meal.price}`;
+  option.value = food.name;
+  option.textContent = `${food.name} - ₦${food.price}`;
   foodSelect.appendChild(option);
 });
 
