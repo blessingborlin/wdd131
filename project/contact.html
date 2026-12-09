@@ -31,10 +31,7 @@
         <table class="table">
             <tr>
                 <td>
-                    <img  class="location" src="images/location.jpg" alt="location map" loading="lazy">
-                </td>
-                <td>
-                    <form class="from">
+                    <form class="from" action="#" method="get">
                       <label for="name">Name:</label>
                       <input type="text" id="name" name="name" required>
 
@@ -54,7 +51,7 @@
                               <option value="+61">Australia (+61)</option>
                             </select>
 
-                            <input type="tel" name="phone" placeholder="Enter phone number" required>
+                            <input type="tel" id="phone" name="phone" placeholder="Enter phone number" required>
                         </div>
 
 
@@ -62,20 +59,19 @@
                        
                         <div class="order-options">
                             <label>
-                               <input type="radio" name="order" value="yes">
+                               <input type="radio" id="yes" name="order" value="yes">
                                 Yes
                             </label>
-
-                           <label>
-                              <input type="radio" name="order" value="no">
-                               No
-                            </label>
+                            <label>
+                               <input type="radio" id="no" name="order" value="No">
+                                No
+                            </label> 
                         </div>
                     
 
                         <div id="orderBox" hidden>
                             <label for="food"> Plase What would you like to order from us today?</label>
-                            <select id="food">
+                            <select id="food"  name="food">
                                 <option value="">Select a meal</option>
                                 <option>Chicken and vegetable salad</option>
                                 <option> Vegetable soup </option>
