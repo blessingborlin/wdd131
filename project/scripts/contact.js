@@ -1,4 +1,4 @@
- const choices = document.querySelectorAll('input[name="order"]');
+const choices = document.querySelectorAll('input[name="order"]');
 const orderBox = document.querySelector("#orderBox");
 
 choices.forEach(choice => {
