@@ -6,6 +6,7 @@ choices.forEach(choice => {
     orderBox.hidden = choice.value !== "yes";
   });
 });
+
 const form = document.querySelector("form");
 const successMessage = document.querySelector("#successMessage");
 
@@ -15,4 +16,6 @@ form.addEventListener("submit", (event) => {
   form.reset();
   successMessage.textContent = `Thanks for the order. Your order is ready to deliver.`;
 });
+
+
  
