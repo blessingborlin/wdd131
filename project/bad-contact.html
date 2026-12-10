@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blexxy Delicious Food | Contact Us</title>
+    <meta name="description" content="WDD 131Dynamic Web Fundamentals Borlin Obianuru Blessing site plan for Blexxy Delicious Food">
+    <meta name="author" content="Borlin Obianuru Blessing">
+    <link rel="stylesheet" href="styles/site-plan.css">
+    <link rel="stylesheet" href="styles/contact.css">
+    <script src="scripts/site-plan.js" defer></script>
+    <script src="scripts/contact.js" defer></script>
+</head>
+<body>
+   <header>
+    <img src="images/logo.png" alt="Blexxy Delicious Food Logo" width="200">
+    <div>
+        <h1> Blexxy Delicious Food</h1>
+    </div>
+    <nav>
+       <button id="menu-button">☰</button>
+        <ul id="navigation">
+          <li><a href="site-plan.html"> Site Plan </a></li>
+          <li><a href="index.html"> Home </a></li>
+          <li><a href="contact.html"> Contact Us</a></li>
+          <li><a href="about-us.html"> About Us</a></li>
+        </ul>
+    </nav>
+   </header> 
+   <main>
+        <table class="table">
+            <tr> 
+                <td>
+                    <img  class="location" src="images/location.jpg" alt="location map" loading="lazy">
+                </td>
+                <td>
+                    <form class="from" action="#" method="get">
+                      <label for="name">Name:</label>
+                      <input type="text" id="name" name="name" required>
+
+                      <label for="email">Email:</label>
+                      <input type="email" id="email" name="email" required>
+
+                       <label for="country-code">Phone Number:</label>
+
+                        <div class="phone-input">
+                         <select id="country-code" name="country-code">
+                             <option value="+234">Nigeria (+234)</option>
+                             <option value="+1">USA (+1)</option>
+                             <option value="+44">UK (+44)</option>
+                             <option value="+233">Ghana (+233)</option>
+                             <option value="+27">South Africa (+27)</option>
+                             <option value="+91">India (+91)</option>
+                              <option value="+61">Australia (+61)</option>
+                            </select>
+
+                            <input type="tel" id="phone" name="phone" placeholder="Enter phone number" required>
+                        </div>
+
+
+                       <label> Please Would you like to order from us today?</label>
+                       
+                        <div class="order-options">
+                            <label>
+                               <input type="radio" id="yes" name="order" value="yes">
+                                Yes
+                            </label>
+                            <label>
+                               <input type="radio" id="no" name="order" value="No">
+                                No
+                            </label> 
+                        </div>
+                    
+
+                        
+                        <div id="orderBox" hidden>
+                            <label for="food"> Plase What would you like to order from us today?</label>
+                            <select id="food"  name="food">
+                                <option value="">Select a meal</option>
+                                <option>Chicken and vegetable salad</option>
+                                <option> Vegetable soup </option>
+                                <option>  Grilled steak  </option>
+                                <option>Spicy chicken stew</option>
+                                <option>  Pancakes    </option>                                 
+                                <option>   Mini doughnuts</option>
+                                <option>   egg, avocado and vegetables</option>
+                                <option>   Grilled chicken salad</option>
+                                <option>   Pasta with mixed vegetables</option>
+                                <option>   Mixed vegetable salad</option>
+                                <option>   stew rice and vegetables</option>
+                                <option>   ganished jellof rice</option>
+                                <option>   French fries</option>
+                                <option>   Rice, grilled meat, boiled egg and vegetables</option>
+                            
+                            </select>
+                            <p id="successMessage" hidden>
+                                Thanks for your order! Your order is ready for delivery.
+                            </p>
+                        </div> 
+                        <label>
+                            <input type="checkbox" id="terms" name="terms" required>
+                            I agree to the  Terms and Services</a>
+                       </label>
+                    
+                        <button type="submit" class="submit">Submit</button>
+                   </form>
+                </td>  
+            </tr>
+        </table>
+    </main>
+    <footer>
+        <p> ©<span id="currentyear"></span> Blexxy Delicious Food</p>  
+        <p id="lastModified"></p>
+   </footer>
+</body>
+</html>
