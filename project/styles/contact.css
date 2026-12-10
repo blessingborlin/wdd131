@@ -49,28 +49,24 @@ form button {
   width: 100%;
   padding: 12px;
 }
-.order-options {
-  display: flex;
-  align-items: center;
-  gap: 30px;
-}
-
-.order-options label {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-}
-
-.order-options input {
-  margin: 0;
-}
-
 label {
     display: flex;
     align-items: center;
     gap: 9px;
 }
+.radio-option {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
 
+.radio-option input {
+    margin: 0;
+}
+
+.radio-option label {
+    margin-right: 15px;
+}
 input[type="checkbox"] {
   width: 18px;
   height: 17px;

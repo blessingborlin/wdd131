@@ -35,7 +35,7 @@
                     <img  class="location" src="images/location.jpg" alt="location map" loading="lazy">
                 </td>
                 <td>
-                    <form class="from" action="#" method="get">
+                    <form id="orderForm" class="form" action="#" method="get">
                       <label for="name">Name:</label>
                       <input type="text" id="name" name="name" required>
 
@@ -57,13 +57,21 @@
 
                             <input type="tel" id="phone" name="phone" placeholder="Enter phone number" required>
                         </div>
+                        <p>Would you like to order from us?</p>
 
+                        <div class="radio-option">
+                          <input type="radio" id="yes" name="order" value="yes">
+                          <label for="yes">Yes</label>
+
+                           <input type="radio" id="no" name="order" value="no">
+                           <label for="no">No</label>
+                        </div>
 
                        
                         <div>
                             <label> Plase What would you like to order from us today?</label>
                             
-                            <select>
+                            <select id="food" name="food">
                                 <option value="">Select a meal</option>
                                 <option>Chicken and vegetable salad: 2800,</option>
                                 <option> Vegetable soup : 3200,</option>
@@ -81,16 +89,16 @@
                                 <option>   Rice, grilled meat, boiled egg and vegetables: 3500,</option>
                             
                             </select>
-                            
-        
                         </div> 
+                        <p id="price"></p>
+
+                        <p id="message"></p>
                         <label>
                             <input type="checkbox" id="terms" name="terms" required>
                                I agree to the Terms and Services
                        </label>
-                    
                         <button type="submit" class="submit">Submit</button>
-                   </form>
+                    </form>
                 </td>  
             </tr>
         </table>
